@@ -1,0 +1,4 @@
+datetime,city,temperature,humidity,condition
+2025-09-01 12:43:42,Mumbai,27.4,80,scattered clouds
+2025-09-01 12:44:46,Mumbai,27.4,80,scattered clouds
+2025-09-01 12:44:54,Mumbai,27.4,80,scattered clouds
